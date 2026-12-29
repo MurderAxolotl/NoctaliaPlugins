@@ -1,0 +1,15 @@
+{
+	"settings.us.label": "Bypass Passwords",
+	"settings.us.description": "Only works if the current user can use sudo without a password",
+
+	"settings.frame.label": "Auto-show UI",
+	"settings.frame.description": "When enabled, the Waydroid UI will open when starting via the plugin",
+
+	"settings.agp.label": "Aggressive Polling",
+	"settings.agp.description": "Use lxc-info to verify container state",
+
+	"settings.gva.label": "Voice Assist Mode",
+	"settings.gva.desc": "Changes how the Google Assistant behaves",
+	"settings.gva.pop_full_ui": "Show Waydroid UI",
+	"settings.gva.headless": "Headless (no UI)"
+}

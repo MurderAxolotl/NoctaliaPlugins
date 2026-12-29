@@ -1,0 +1,65 @@
+id           = "murderaxolotl/waydroidControl"
+name         = "Waydroid Control"
+version      = "1.0.0"
+min_noctalia = "5.0.0"
+plugin_api   = 3
+author       = "MurderAxolotl"
+icon         = "puzzle"
+description  = "A quick and dirty control panel for Waydroid"
+
+[[service]]
+id = "wayservice"
+entry = "service.luau"
+
+[[panel]]
+id = "waypanel"
+entry = "waypanel.luau"
+width = 300
+height = 300
+placement = "attached"
+position = "auto"
+open_near_click = true
+
+[[panel]]
+id = "wayconf"
+entry = "wayconf.luau"
+width = 300
+height = 300
+placement = "attached"
+position = "auto"
+
+[[widget]]
+id = "waywidget"
+entry = "waywidget.luau"
+
+[[setting]]
+key = "gvaInteractionMode"
+type = "select"
+label_key       = "settings.gva.label"
+description_key = "settings.gva.desc"
+options = [
+	{ value = "pop_full_ui", label_key = "settings.gva.pop_full_ui" },
+	{ value = "headless", label_key = "settings.gva.headless" }
+]
+default = { value = "pop_full_ui", label_key = "settings.gva.pop_full_ui" }
+
+[[setting]]
+key   = "aggressivePolling"
+type  = "bool"
+label_key = "settings.agp.label"
+description_key = "settings.agp.description"
+default = true
+
+[[setting]]
+key   = "execUseSudo"
+type  = "bool"
+label_key = "settings.us.label"
+description_key = "settings.us.description"
+default = false
+
+[[setting]]
+key    = "showFrameOnBoot"
+type  = "bool"
+label_key = "settings.frame.label"
+description_key = "settings.frame.description"
+default = true

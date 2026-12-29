@@ -9,3 +9,13 @@ license      = "MIT"
 deprecated   = false
 icon         = "puzzle"
 description  = "Provides an indicator for the current governor"
+
+[[plugin]]
+id           = "murderaxolotl/waydroidControl"
+name         = "Waydroid Control"
+version      = "1.0.0"
+min_noctalia = "5.0.0"
+plugin_api   = 3
+author       = "MurderAxolotl"
+icon         = "puzzle"
+description  = "A quick and dirty control panel for Waydroid"
